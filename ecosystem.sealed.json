@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-marine-realtime-api",
+  "iv": "nKqw3iWlzIfnXUxK",
+  "authTag": "yf-VPRkEl8W4g4aykfu_Ww",
+  "ciphertext": "0kBnS8idghn8El04Bd6xphRotQ2L-mXhrSMEIwR7OhBUjWkZ_zrJI7WUGIndf4HWL3ExcBvrgNzI2iC-63CpiiP38zBev1xwAM-zk25dNDr5obIgcFD55rBhBLy5klbm7kHgt9-islI4uixkvtqM5Vxe6yKmVONeJvnm8LXXCzD73FIUgVoxZuQyvOu3uWWiF1adCip-Gm4Gm658fbL8KyJtnE1XK9PDSSneDKTmep-lAnWX2r9lrty3Q2IK_P89T6OJtEudUHoUJsiMjSthAA7iddGVbqSMPtGKOxrztq0GmqdxjgwOKYtUNj66g6ZDRmYyK4OeL33ZmqysJAOwQCkmwuDGI1IKgyoNCtA3-eMByI7sahmHkNpj9WDZPZ0D6W4kQnIPNXVrU5QTvkxhh28eIxzwELUms5RkdRVMrz2IH_F0p8QBf-yIOKTOgPJ4SVjR4keEFWxuMIK88-tn-wAOMyW4jLHEoLqw5impCeSu2H946XkkAAdve9EMV0lrE_3_Ddnh3NuOzoeHlQ9jzwB9p8QAgqISxyK_wYgqPgAZpCL4UqyAwgGcH2AOWJo-RkmdwO77R2RItLCjAOSAW3x9WBBX9MVomFhwbqxTmfrgbWO8N-EmieNxAQmcaKkyZynAuG6hnWEWBd_D8GTcBveaG3eQD1QJZ8IAkEiYgMj-_1t4Z7EG3NE4lGI_5G7QSobUnLIvxbv2lQdTtTfqdWponw9-NLTiqhO3Qe7jHyYHDDngkJM7BmZHLg",
+  "encryptedAt": "2026-12-11T09:38:43.297Z"
+}

@@ -60,13 +60,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌊 🚢 📡 🔌 🧰 🍿 🦊 Marine Realtime Api
+## 🌊 Marine Realtime Api
 
-**About:** ECO-SYS Marine project focused on real-time API services, maintained in a dedicated repository.
+**About 🚢:** ECO-SYS Marine project focused on real-time API 📡 services, maintained in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-marine-realtime-api/](https://simoouahbighalinoa.github.io/eco-marine-realtime-api/)
+🔌 **Website:** [https://simoouahbighalinoa.github.io/eco-marine-realtime-api/](https://simoouahbighalinoa.github.io/eco-marine-realtime-api/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍿
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦊 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
